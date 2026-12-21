@@ -126,7 +126,7 @@ export default function Home() {
           <div className="mt-10">
             <h2 className="text-2xl font-bold tracking-tight mb-5 flex items-center gap-2">
               <span className="bg-indigo-100 dark:bg-indigo-900/50 w-2 h-8 rounded-full inline-block"></span>
-              PROYECTOS HECHOS PARA DEMOSTRACIÓN:
+              PROYECTOS HECHOS PARA DEMOSTRACIÓN y PET FINDER MI APLICACIÓN REAL 100% FUNCIONAL:
             </h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -138,7 +138,7 @@ export default function Home() {
               <ProjectCard
                 title="PET FINDER"
                 emoji="🐾"
-                href="https://pet-finder-next-tau.vercel.app"
+                href="https://the-new-pet-finder.vercel.app/"
               />
               <ProjectCard
                 title="PIEDRA PAPEL Y TIJERAS ONLINE"
@@ -191,7 +191,7 @@ function ProjectCard({
         </h3>
       </div>
       <p className="text-sm text-zinc-500 dark:text-zinc-400 mt-2 flex items-center gap-1">
-        <span>Ver demo</span>
+        <span>Ver Proyecto</span>
         <svg
           className="w-4 h-4 group-hover:translate-x-0.5 transition-transform"
           fill="none"
